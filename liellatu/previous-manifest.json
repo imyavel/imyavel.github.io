@@ -13,7 +13,6 @@
       "iv": "fyTcXoR2iBPuRRVp"
     }
   },
-  "batch_release": "r276d3dde939047d2a59c",
   "book_id": "liellatu-pasauleziura",
   "format_version": 3,
   "gateway": {
@@ -25,19 +24,18 @@
   },
   "globals": {
     "bytes": 14277811,
-    "cipher_sha256": "763312b78dc23ca2c956e7164e799e78b3f515ed8bc5c0d98546ffa2d763b4ba",
+    "cipher_sha256": "799d1ca8237cf58992a9d475c635da91753179a8b151e55f6e0d5fb4508097d1",
     "file": "book/globals.txt",
-    "sha256": "3ae6a931f71a213551bb2d1782c8c84fe0b8bc3a5a89d88cc42b99c0f13fd400"
+    "sha256": "5eb136fd296febb0dea7f622ac3b001091c765525704dddf733e6e1654fb4250"
   },
-  "release_sha256": "2dff4cb3acb6f20b569931026419bf0d43d6812335eede094b9308a8584fd96c",
-  "source_commit": "3e4211bca332f2ddc3f9a1599ab5f8cc8983a4c7",
-  "updated_at": "2026-11-29T02:14:33.397+00:00",
+  "release_sha256": "985e9e6ec53318769d355eedff6a063409e33120921faba2eb1ab57eb430af30",
+  "updated_at": "2026-11-29T03:24:16+00:00",
   "volumes": [
     {
       "bytes": 4551067,
-      "cipher_sha256": "87b987b5118c8d82d365797a498f74e8ff02ff6356e38b8cfa5f383c4d8d1c4d",
+      "cipher_sha256": "ac5a1b2ce48b3a7c30cdcf25e61adbd5dcf87d5ccab3799d508fd94922564c0b",
       "file": "book/v01.txt",
-      "html_sha256": "2268380af3f4b4fd8cf0cc09609a176896ae2abf7dda5d769b984c7c83946c70",
+      "html_sha256": "1c31c863534f07f3807ad38f3c142a5d8a588488dc0d3550ed8e3b782f95bc86",
       "pages": [
         1,
         2,
@@ -72,7 +70,7 @@
         31,
         32
       ],
-      "reviewed_html_sha256": "c579162c0d60a6962a73a651da7b8d5a5e1510d5a479a70b0ab9c66162e05f29",
+      "reviewed_html_sha256": "0f36b98dda012c0fd18441490bd95e57f8b2c51ea41b01a3a8aef1cbc4906f85",
       "volume": 1
     },
     {
@@ -1126,10 +1124,10 @@
       "volume": 26
     },
     {
-      "bytes": 1555642,
-      "cipher_sha256": "1071155e9de228cac3920e15d499db8a8fcd0b8889593f6358049a0541644418",
+      "bytes": 1555653,
+      "cipher_sha256": "870046d3ac289c5018e47753961eb20adbc3cad41fa3bd4f3e0217b8260669e9",
       "file": "book/v27.txt",
-      "html_sha256": "81715e7e6e6343058fbe036cc6a21b7886bf5627f7cbce40a631a4ab250db09a",
+      "html_sha256": "c95585abeeb407a02921b4317f13ff3660a065b197045540bb1aaf8496502c84",
       "pages": [
         833,
         834,
@@ -1164,7 +1162,7 @@
         863,
         864
       ],
-      "reviewed_html_sha256": "bd1def51959781d3a67f572205ac7a576dd171879a9eb6ac0955c0deb71c15bb",
+      "reviewed_html_sha256": "7b186e6ed55b16d2afb43aec4702411b0f6cbf02344bca39df1ae97eab54a736",
       "volume": 27
     },
     {
