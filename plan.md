@@ -9,7 +9,7 @@
 Группа «Круг Жизни», тема 91 «Сайт Будущий Мир» (маршрут `budmir`, роль `C:/Users/Administrator/krug/roles/krug_budmir.md`,
 с 29.11.2026): ответы на обращения ботом @ivaniv_bot и **только новое** — новые действия и ошибки, которые не удаётся исправить
 самому; итоги проверок и завершение уже объявленных работ не повторять (@imyavel, сообщение 93). Сторожа ветки (очередь
-`devs_inbox.py wait --route budmir`, будильники `alarms.py --route budmir wait`) — фоновые команды этой сессии; при ролловере
+`C:/Users/Administrator/krug/tools/inbox.py wait --route budmir`, будильники `C:/Users/Administrator/krug/tools/alarms.py --route budmir wait`; механизм группы — `C:/Users/Administrator/krug/` (с 29.11), дела группы — только с сессией маршрута `krug`) — фоновые команды этой сессии; при ролловере
 преемник взводит их по роли ветки. Отчёт 29.11 — сообщение 92.
 
 ## Исполнители
