@@ -6,10 +6,11 @@
 > карта корпуса — `yaniktoim/PROJECT.md`. Здесь — только текущее состояние.
 
 ## Ветка Telegram
-Группа «Круг Жизни», тема 91 «Сайт Будущий Мир» (маршрут `site`, роль `C:/Users/Administrator/krug/roles/krug_site.md`,
-с 29.11.2026): итоги работ и ответы на обращения — туда, ботом @ivaniv_bot. Сторожа ветки (очередь `devs_inbox.py wait --route site`,
-будильники `alarms.py --route site wait`) — фоновые команды этой сессии; при ролловере преемник взводит их по роли ветки.
-Отчёт 29.11 — сообщение 92 (сделанное 27.11 + текущие ТЗ); по приёмке ТЗ 01 обоих репо — итог в тему.
+Группа «Круг Жизни», тема 91 «Сайт Будущий Мир» (маршрут `budmir`, роль `C:/Users/Administrator/krug/roles/krug_budmir.md`,
+с 29.11.2026): ответы на обращения ботом @ivaniv_bot и **только новое** — новые действия и ошибки, которые не удаётся исправить
+самому; итоги проверок и завершение уже объявленных работ не повторять (@imyavel, сообщение 93). Сторожа ветки (очередь
+`devs_inbox.py wait --route budmir`, будильники `alarms.py --route budmir wait`) — фоновые команды этой сессии; при ролловере
+преемник взводит их по роли ветки. Отчёт 29.11 — сообщение 92.
 
 ## Исполнители
 Разработчик — headless Claude (`~/ops/claude/bin/claude_worker.py`), модель `claude-opus-5-5`, effort `xhigh`, Fast нет.
@@ -17,10 +18,10 @@
 
 | ТЗ | Репо | run_dir | Состояние |
 |---|---|---|---|
-| `tz/01_pdf_footer.md` — подвал book.pdf: «Будущий Мир» → https://imyavel.github.io/ вместо BNEIADAM.COM | imyavel.github.io | `C:/Users/Administrator/.claude/ops/runs/cc98ba33-2819-4593-abda-c783255adc15` | работает (с 2026-11-29 18:07) |
+| `tz/01_pdf_footer.md` — подвал book.pdf: «Будущий Мир» → https://imyavel.github.io/ вместо BNEIADAM.COM | imyavel.github.io | `C:/Users/Administrator/.claude/ops/runs/cc98ba33-2819-4593-abda-c783255adc15` | принято 18:21 (`34be17b`, `da1f83f`; живой book.pdf = коммит) |
 | `yaniktoim/tz/01_md_archive.md` — 19 исторических md → `archive/`, закрыть `roadmap_mus_songs.md` | yaniktoim | `C:/Users/Administrator/.claude/ops/runs/f5d53fe7-03d4-4bea-9724-37bd30c2feda` → доработка `tz/01a_md_archive_html.md`: `C:/Users/Administrator/.claude/ops/runs/c8ed2e63-fdc1-4245-9976-eb87106fa5d5` | принято (01: `5debe5cc`, `ec36b9fe`; 01a: `9a70cdc9`, `90ec8302`) |
 
-Следующий шаг: по выходу сторожа — приёмка по `~/ops/roles/lead.md` (отчёт + свои проверки), доклад оператору.
+Активных исполнителей нет. Следующий шаг — ответы оператора по разделу «Ждёт ответа» и обращения темы 91.
 
 ## Решения оператора
 - 2026-11-29: автодобавление `[mus]` в «Песнь Ступеней» — не делать (выравнивает агент: `songs_drift.mjs`).
