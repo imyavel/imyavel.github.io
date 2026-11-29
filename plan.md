@@ -18,7 +18,7 @@
 | ТЗ | Репо | run_dir | Состояние |
 |---|---|---|---|
 | `tz/01_pdf_footer.md` — подвал book.pdf: «Будущий Мир» → https://imyavel.github.io/ вместо BNEIADAM.COM | imyavel.github.io | `C:/Users/Administrator/.claude/ops/runs/cc98ba33-2819-4593-abda-c783255adc15` | работает (с 2026-11-29 18:07) |
-| `yaniktoim/tz/01_md_archive.md` — 19 исторических md → `archive/`, закрыть `roadmap_mus_songs.md` | yaniktoim | `C:/Users/Administrator/.claude/ops/runs/f5d53fe7-03d4-4bea-9724-37bd30c2feda` | работает (с 2026-11-29 18:07) |
+| `yaniktoim/tz/01_md_archive.md` — 19 исторических md → `archive/`, закрыть `roadmap_mus_songs.md` | yaniktoim | `C:/Users/Administrator/.claude/ops/runs/f5d53fe7-03d4-4bea-9724-37bd30c2feda` → доработка `tz/01a_md_archive_html.md`: `C:/Users/Administrator/.claude/ops/runs/c8ed2e63-fdc1-4245-9976-eb87106fa5d5` | 01 принято 18:15 (`5debe5cc`, `ec36b9fe`); 01a работает |
 
 Следующий шаг: по выходу сторожа — приёмка по `~/ops/roles/lead.md` (отчёт + свои проверки), доклад оператору.
 
