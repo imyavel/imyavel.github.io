@@ -13,6 +13,7 @@
       "iv": "fyTcXoR2iBPuRRVp"
     }
   },
+  "batch_release": "r20261129T071824-0b9b7e9a",
   "book_id": "liellatu-pasauleziura",
   "format_version": 3,
   "gateway": {
@@ -23,13 +24,14 @@
     "script_sha256": "c3c4cca78087adcaf8aee016497d4e4b73dedf07c3100be7d5796b0259228e24"
   },
   "globals": {
-    "bytes": 14277811,
-    "cipher_sha256": "799d1ca8237cf58992a9d475c635da91753179a8b151e55f6e0d5fb4508097d1",
+    "bytes": 14330692,
+    "cipher_sha256": "9f50e72eba275d701d40acf8a15f3ba04f0aa7a125adeb1635d12fffa75e08fe",
     "file": "book/globals.txt",
-    "sha256": "5eb136fd296febb0dea7f622ac3b001091c765525704dddf733e6e1654fb4250"
+    "sha256": "120519ac0833fcd8a4f7c20cb09015eb7e7af5ca11be998c70de0f03a4785e9c"
   },
-  "release_sha256": "985e9e6ec53318769d355eedff6a063409e33120921faba2eb1ab57eb430af30",
-  "updated_at": "2026-11-29T03:24:16+00:00",
+  "release_sha256": "c4d35c96bdb8f1d1d66a563fcb297c1332cb117524887550a72de65d9df09ea6",
+  "source_commit": "4949782640c6e0fb346123530c8a3316d36defee",
+  "updated_at": "2026-11-29T08:00:36.776+00:00",
   "volumes": [
     {
       "bytes": 4551067,
@@ -70,7 +72,7 @@
         31,
         32
       ],
-      "reviewed_html_sha256": "0f36b98dda012c0fd18441490bd95e57f8b2c51ea41b01a3a8aef1cbc4906f85",
+      "reviewed_html_sha256": "0a48493dd8f6f225aefed494615a54f7710175e72d021b15b990f6c19f9b883c",
       "volume": 1
     },
     {
@@ -112,7 +114,7 @@
         63,
         64
       ],
-      "reviewed_html_sha256": "7e1d19eff2b573686711b43840a096a3f8ec00906c4ced7ee34c59d357972df7",
+      "reviewed_html_sha256": "0befb36c262058bf0ea6c367116daa4f9e37830313b28f066a8bd61e93f01c55",
       "volume": 2
     },
     {
@@ -154,7 +156,7 @@
         95,
         96
       ],
-      "reviewed_html_sha256": "0cebbbdeae30817efef10dc86e057093a4a23b5572f438d67e01a8ec076fdfa1",
+      "reviewed_html_sha256": "56ceacd7ea92b436be58ee93b4a6498cd7815017f11d421036709638d0e40088",
       "volume": 3
     },
     {
@@ -196,7 +198,7 @@
         127,
         128
       ],
-      "reviewed_html_sha256": "bffa4fbfe8befb7e5460dab1cd77105fe531267dcd5e8066426c1f39af3a7325",
+      "reviewed_html_sha256": "926a874efb357ab3da9e4a20f14fed4e1ea5a75d95b6a8a5575f28d542bb521c",
       "volume": 4
     },
     {
@@ -238,7 +240,7 @@
         159,
         160
       ],
-      "reviewed_html_sha256": "6313e7a10dccf626469d904d6d8fa5e802883a56dda3e7137e66e04650aeadc0",
+      "reviewed_html_sha256": "44d2bce305b77d5bea3a2617e2f14bf1d10932d7a2fd2ff6514ae1136d16ea3d",
       "volume": 5
     },
     {
@@ -280,7 +282,7 @@
         191,
         192
       ],
-      "reviewed_html_sha256": "5e77ac0315fd3c6dc2396d82962bd1f0473f1ef0659c3dc8a2bcacb4cd3aabd1",
+      "reviewed_html_sha256": "bf6ae0c87c60f91a6d497c0da2f0b19d1b789ad7d7f19fed73a384050e8d1a43",
       "volume": 6
     },
     {
@@ -322,7 +324,7 @@
         223,
         224
       ],
-      "reviewed_html_sha256": "699fe3856020a84d3d1d04ffe7e6a75b0b4b041d0e3780f26f7d0bbf30ed034e",
+      "reviewed_html_sha256": "e9cd569f4e11936cc06aa775dbcbdb8f71826eb99eb127afc79c95f1d9c19d70",
       "volume": 7
     },
     {
@@ -364,7 +366,7 @@
         255,
         256
       ],
-      "reviewed_html_sha256": "86643ebfa5ee55f1b027196c248418c2006808e66eb6b219d46d6e579c1cb728",
+      "reviewed_html_sha256": "f9e8eba9d085adc2be3292874e5d6e6a2c731558701afeb41c400481ca5f745c",
       "volume": 8
     },
     {
@@ -406,7 +408,7 @@
         287,
         288
       ],
-      "reviewed_html_sha256": "91fa78018416bfac4491520d4bd3f9bd5137978b7e390a53787cbe71d4347066",
+      "reviewed_html_sha256": "c48cd910c0a7a93f7dc7abc7c2787049155a68568955a920a489539f8e3096f6",
       "volume": 9
     },
     {
@@ -448,7 +450,7 @@
         319,
         320
       ],
-      "reviewed_html_sha256": "860998892736ddbb2ac86f53ee146e09965bcc6ac4dec4f24ab927ea5394933c",
+      "reviewed_html_sha256": "571a1bed7e47f845a03850643a7b60b539bad779083ccd260817316123ccee04",
       "volume": 10
     },
     {
@@ -490,7 +492,7 @@
         351,
         352
       ],
-      "reviewed_html_sha256": "84488e5fb0dffe501d45c21910ce7518c937469f0f38ca75bb99228b3b78c631",
+      "reviewed_html_sha256": "cdfc8077f7b1b38c0d88d36b48234bb94de1f245326b6fd2b24ff5aa17a37de3",
       "volume": 11
     },
     {
@@ -532,7 +534,7 @@
         383,
         384
       ],
-      "reviewed_html_sha256": "9427f071b4ac728647ab58d466e8dd1c6f2b20bae90c06377ff41e593d1270ca",
+      "reviewed_html_sha256": "4b4bf89dd4244e39045936794fc5f38a0eaa89b5689040a3e84e261e867b434c",
       "volume": 12
     },
     {
@@ -574,7 +576,7 @@
         415,
         416
       ],
-      "reviewed_html_sha256": "61f32a2954a09a59aa6bcce5fe3c91bff8da07c27be5eab2fd4b7bf6e9129a56",
+      "reviewed_html_sha256": "52fb0e53eb6e405383033629d47b25b9d8bd882910af71ef65160fa2727e521a",
       "volume": 13
     },
     {
@@ -616,7 +618,7 @@
         447,
         448
       ],
-      "reviewed_html_sha256": "988ea1ff63f8f8ce394846723c5f9d7cd4ca84f1734a90074c4e64ae4eb819c3",
+      "reviewed_html_sha256": "182393bc678bddb57db1b6c234e35e6429088897275c46b469746c3a69b902ce",
       "volume": 14
     },
     {
@@ -658,7 +660,7 @@
         479,
         480
       ],
-      "reviewed_html_sha256": "2b64f89c7d4081047cb87691796b8efc76ba843d89548330af407fd3e686e762",
+      "reviewed_html_sha256": "b250198cc2e07b40a72888899c9dc445cd7fb87143f5cb79a7738de4f31591ea",
       "volume": 15
     },
     {
@@ -700,7 +702,7 @@
         511,
         512
       ],
-      "reviewed_html_sha256": "93759c41a91fa250f5742afbb5a063dfad1826c6864eb79cf02e82e223733eb2",
+      "reviewed_html_sha256": "73292ddfb44a3a381570a5d93ae295deadb6aa83bc9c1d17973b57b8de7afd91",
       "volume": 16
     },
     {
@@ -742,7 +744,7 @@
         543,
         544
       ],
-      "reviewed_html_sha256": "505ce23dd59918df26ba0ff33fb09dbfb83bc78f90d874939d92fab2472e391d",
+      "reviewed_html_sha256": "f8a1d9630e3afeb841bf00be5616944e7780c4955f9e30c397522b611c92e6e5",
       "volume": 17
     },
     {
@@ -784,7 +786,7 @@
         575,
         576
       ],
-      "reviewed_html_sha256": "4ddf7d931d3da9cabba7c4f8960c94f27b76c36ae57556e1ba88285a54effd3c",
+      "reviewed_html_sha256": "58ff3de43b79c4a8fdd26be883c80258de5d62ffe4600758216cdc5686087948",
       "volume": 18
     },
     {
@@ -826,7 +828,7 @@
         607,
         608
       ],
-      "reviewed_html_sha256": "43ac91256067f55771ad38b9388adde70ee71530d30fb4615127203dd0d05882",
+      "reviewed_html_sha256": "5398e8898ef9e91f904f1de13c464a208567c76296f6ef0d77dc23433cf87109",
       "volume": 19
     },
     {
@@ -868,7 +870,7 @@
         639,
         640
       ],
-      "reviewed_html_sha256": "2ebd0b0d986a89c5e95c73f976c54327e356b2608b65d0307e93ece9aa8f31c6",
+      "reviewed_html_sha256": "02fb1177373984626ebc005c787adab5a7074452e8077f95cf9a20b957a1d603",
       "volume": 20
     },
     {
@@ -910,7 +912,7 @@
         671,
         672
       ],
-      "reviewed_html_sha256": "4ee70e2c5de23abf2c681247f0ce70441486c0236d31e1a914ee2b40fd978629",
+      "reviewed_html_sha256": "ff8e91cbda5f937f82a062f781446994a66ee012166a820d1dd73e8e3272f037",
       "volume": 21
     },
     {
@@ -952,7 +954,7 @@
         703,
         704
       ],
-      "reviewed_html_sha256": "036df2535a5cad191be6cad251b90e718df5b347ed4b8152ce560cd54ae4c8c2",
+      "reviewed_html_sha256": "09397da052b94f860dda8c6eba1eb042b14b017da504edcc721eb1e888d12e4b",
       "volume": 22
     },
     {
@@ -994,7 +996,7 @@
         735,
         736
       ],
-      "reviewed_html_sha256": "257bcc9de30521a78c7abd6ab04436dfa66b93fae9bf7da012a522c2a5bd06fc",
+      "reviewed_html_sha256": "ee11433273b39ca4ebfbee92245a7599a8f08f66a879959d80603d9805805be7",
       "volume": 23
     },
     {
@@ -1036,7 +1038,7 @@
         767,
         768
       ],
-      "reviewed_html_sha256": "832ea83b3df1b1946c060af7ad84750b5349a6147b58bd27f63539c7c034165c",
+      "reviewed_html_sha256": "895762e531740b6695405641e058b65c6c5c26959a2c90a48ddc1c23981d5c10",
       "volume": 24
     },
     {
@@ -1078,7 +1080,7 @@
         799,
         800
       ],
-      "reviewed_html_sha256": "91ac866f310608797461e38c281d7b922a4a91d676154f896aad8baddf773427",
+      "reviewed_html_sha256": "c1588877f9f8339eae404ec7f176762a9ba0d121dd21df5ffc8967c062aa3297",
       "volume": 25
     },
     {
@@ -1120,7 +1122,7 @@
         831,
         832
       ],
-      "reviewed_html_sha256": "0d9caf10af45d51a3c91869a76776458008774e7b6b95aa7bc181dc5382802e5",
+      "reviewed_html_sha256": "c122f16a51d02654d6d2bed194f2b216b6f6eaf13922e8315974c34fee65c8e2",
       "volume": 26
     },
     {
@@ -1162,21 +1164,26 @@
         863,
         864
       ],
-      "reviewed_html_sha256": "7b186e6ed55b16d2afb43aec4702411b0f6cbf02344bca39df1ae97eab54a736",
+      "reviewed_html_sha256": "afcbc20916dd935bc764f655a5a55266e9292f6471ba9f97bba500a08396cebc",
       "volume": 27
     },
     {
-      "bytes": 533711,
-      "cipher_sha256": "4135d3c83292b6b51b4c698a9f766536ced85ea790c19a96b369d29496469ef3",
+      "bytes": 1095230,
+      "cipher_sha256": "f5b114e6237708c6bd8e45629c903758f0c831ed3076ebd86001a36c2130c133",
       "file": "book/v28.txt",
-      "html_sha256": "0eb4f030d2b1448c53ad3a75004ede6243744ed46874f358f7ebb39b1b679a74",
+      "html_sha256": "2b51faae135d326dc35be736b98419c0076c117e837bac9429e2e5d487f86aba",
       "pages": [
         865,
         866,
         867,
-        868
+        868,
+        869,
+        870,
+        871,
+        872,
+        873
       ],
-      "reviewed_html_sha256": "2dc6544df936911fb4061a6f4f5548699db349203fd019fb0360ef3f33a10957",
+      "reviewed_html_sha256": "fad25c419cba40dcaf48ffdf6d2d3a704b5a94428c86811003133b106283eac4",
       "volume": 28
     }
   ]
