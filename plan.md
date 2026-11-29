@@ -1,0 +1,32 @@
+# План ведущего — проект «Будущий Мир» (https://imyavel.github.io/) целиком
+
+> Ведущий (проектировщик) — сессия Claude Desktop «Сайт Будущий Мир». Охват — весь проект: хаб
+> (`imyavel.github.io`: главная, `modus-operandi/`, `contacts/`, `liellatu/`), `yaniktoim`, `zohar-sulam`,
+> `savitri`, `gilgulim`. Локальные клоны — `C:/Users/Administrator/imyavel/<репо>`. Карта хаба — `README.md`,
+> карта корпуса — `yaniktoim/PROJECT.md`. Здесь — только текущее состояние.
+
+## Исполнители
+Разработчик — headless Claude (`~/ops/claude/bin/claude_worker.py`), модель `claude-opus-5-5`, effort `xhigh`, Fast нет.
+Сторож: `python -X utf8 ~/ops/claude/bin/claude_worker.py watch <run_dir>` (фоновая команда, по одному на исполнителя).
+
+| ТЗ | Репо | run_dir | Состояние |
+|---|---|---|---|
+| `tz/01_pdf_footer.md` — подвал book.pdf: «Будущий Мир» → https://imyavel.github.io/ вместо BNEIADAM.COM | imyavel.github.io | — | запуск |
+| `yaniktoim/tz/01_md_archive.md` — 19 исторических md → `archive/`, закрыть `roadmap_mus_songs.md` | yaniktoim | — | запуск |
+
+Следующий шаг: по выходу сторожа — приёмка по `~/ops/roles/lead.md` (отчёт + свои проверки), доклад оператору.
+
+## Решения оператора
+- 2026-11-29: автодобавление `[mus]` в «Песнь Ступеней» — не делать (выравнивает агент: `songs_drift.mjs`).
+- 2026-11-29: исторические md yaniktoim — в `archive/`.
+- 2026-11-29: bneiadam.com не поддерживается; ссылки подвала book.pdf → https://imyavel.github.io/ (ссылка — слова «Будущий Мир»).
+
+## Ждёт ответа оператора
+1. **bneiadam в теле книги** `modus-operandi/book.pdf`: 26 ссылок (стр. 6, 63–71: `bneiadam.com/forum/…` и др.) — сейчас
+   ведут через редирект на несуществующие страницы хаба. Рекомендация: снять ссылки, текст оставить. Умолчания нет — не делать.
+2. **bneiadam в корпусе yaniktoim**: в одной статье текст «(с) 2020-2022, BNEIADAM.COM, Зеир Арихович Анпин»; остальные
+   8 упоминаний — группа Facebook `groups/bneiadam` (это не домен). Умолчания нет — не делать.
+3. Из прежних задач yaniktoim (без ответа — не делать, умолчания нет):
+   а) подвал-призыв к распространению сейчас только на главной yaniktoim; на все страницы — по «да»;
+   б) однострочный спойлер с картинкой показывает её уменьшенной целиком (раньше — обрезка); вернуть обрезку — по «да»;
+   в) загрузка аудио редакторами (не admin) — нужен передеплой воркера (`wrangler deploy`), токен Cloudflare даёт оператор.
