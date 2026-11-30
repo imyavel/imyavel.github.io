@@ -1,43 +1,23 @@
 {
+  "format_version": 3,
+  "book_id": "liellatu-pasauleziura",
   "access": {
+    "key_id": "dab870863eaef2001fda1f1f6bd50f4f6a2bd1318c30bb1a92f83f5f6d0d8df8",
     "kdf": {
+      "name": "PBKDF2",
       "hash": "SHA-256",
       "iterations": 600000,
-      "name": "PBKDF2",
       "salt": "U74i0RhiU+O4D1xAyxAUxDMH3c5RrGOsfx6v/O0xw/E="
     },
-    "key_id": "dab870863eaef2001fda1f1f6bd50f4f6a2bd1318c30bb1a92f83f5f6d0d8df8",
-    "revision": 1,
     "wrapped_key": {
-      "data": "tA2BSz7/+a4kRN4oipslD2pkobRTo/aL4a4AOfdOn/J3X7D2/Vb78JPNpiEN5DlY",
-      "iv": "fyTcXoR2iBPuRRVp"
-    }
+      "iv": "fyTcXoR2iBPuRRVp",
+      "data": "tA2BSz7/+a4kRN4oipslD2pkobRTo/aL4a4AOfdOn/J3X7D2/Vb78JPNpiEN5DlY"
+    },
+    "revision": 1
   },
-  "batch_release": "r634b64d85ede4549b391",
-  "book_id": "liellatu-pasauleziura",
-  "format_version": 3,
-  "gateway": {
-    "format_version": 1,
-    "index": "gateway-a9afd2121f7ceb57c152118c6a8d722c30c6314a13b8cbf118171840d3452846.html",
-    "index_sha256": "a9afd2121f7ceb57c152118c6a8d722c30c6314a13b8cbf118171840d3452846",
-    "script": "access-c3c4cca78087adcaf8aee016497d4e4b73dedf07c3100be7d5796b0259228e24.js",
-    "script_sha256": "c3c4cca78087adcaf8aee016497d4e4b73dedf07c3100be7d5796b0259228e24"
-  },
-  "globals": {
-    "bytes": 15299761,
-    "cipher_sha256": "43f5714e78295c3d3924e14a213e8f449b54d1c21115e125f1ec1421518cd3a7",
-    "file": "book/globals.txt",
-    "sha256": "c42900b5410ed99a2422b8153e2dd1820a29f08f08a3021d4b4069e53b5d4b7d"
-  },
-  "release_sha256": "6f9ba14ad243887027899fc383adfacbf7912204009051152cd6312a63dee7c4",
-  "source_commit": "6591d886005b80297fabacc705da889885e7db7a",
-  "updated_at": "2026-11-30T09:06:06.798+00:00",
   "volumes": [
     {
-      "bytes": 4551067,
-      "cipher_sha256": "ac5a1b2ce48b3a7c30cdcf25e61adbd5dcf87d5ccab3799d508fd94922564c0b",
-      "file": "book/v01.txt",
-      "html_sha256": "1c31c863534f07f3807ad38f3c142a5d8a588488dc0d3550ed8e3b782f95bc86",
+      "volume": 1,
       "pages": [
         1,
         2,
@@ -72,14 +52,14 @@
         31,
         32
       ],
-      "reviewed_html_sha256": "f785c9064da86aee11ec6a34562d24b802acfdca407b83afa3990685f16dc64c",
-      "volume": 1
+      "html_sha256": "1c31c863534f07f3807ad38f3c142a5d8a588488dc0d3550ed8e3b782f95bc86",
+      "bytes": 4551067,
+      "file": "book/v01.txt",
+      "cipher_sha256": "ac5a1b2ce48b3a7c30cdcf25e61adbd5dcf87d5ccab3799d508fd94922564c0b",
+      "reviewed_html_sha256": "f785c9064da86aee11ec6a34562d24b802acfdca407b83afa3990685f16dc64c"
     },
     {
-      "bytes": 5772536,
-      "cipher_sha256": "c786cd1034cd3ccd5ebd53b3d8ba868b74b15924a2b98692712023da7c10361f",
-      "file": "book/v02.txt",
-      "html_sha256": "a47c01863e43dc78f8032676f15322984c093cd1f8101d9516ac434d0971a873",
+      "volume": 2,
       "pages": [
         33,
         34,
@@ -114,14 +94,14 @@
         63,
         64
       ],
-      "reviewed_html_sha256": "36fde54730a50b42318485ba6fcb344b69c2ee599c48d3e9ff1f592443a2913e",
-      "volume": 2
+      "html_sha256": "a47c01863e43dc78f8032676f15322984c093cd1f8101d9516ac434d0971a873",
+      "bytes": 5772536,
+      "file": "book/v02.txt",
+      "cipher_sha256": "c786cd1034cd3ccd5ebd53b3d8ba868b74b15924a2b98692712023da7c10361f",
+      "reviewed_html_sha256": "36fde54730a50b42318485ba6fcb344b69c2ee599c48d3e9ff1f592443a2913e"
     },
     {
-      "bytes": 4063723,
-      "cipher_sha256": "aa7a53e91abd4b24072d3a7e341b355469da49dce85061c60af0365a25d4506c",
-      "file": "book/v03.txt",
-      "html_sha256": "d4251eaed95a0093473aa6b5540e0ec21f5c115bd599f4d93e108e11415e10b6",
+      "volume": 3,
       "pages": [
         65,
         66,
@@ -156,14 +136,14 @@
         95,
         96
       ],
-      "reviewed_html_sha256": "70e6b8514615cfb25bdac73be841c5afc6da7337560b448bf9793a4d3a254189",
-      "volume": 3
+      "html_sha256": "d4251eaed95a0093473aa6b5540e0ec21f5c115bd599f4d93e108e11415e10b6",
+      "bytes": 4063723,
+      "file": "book/v03.txt",
+      "cipher_sha256": "aa7a53e91abd4b24072d3a7e341b355469da49dce85061c60af0365a25d4506c",
+      "reviewed_html_sha256": "70e6b8514615cfb25bdac73be841c5afc6da7337560b448bf9793a4d3a254189"
     },
     {
-      "bytes": 20077777,
-      "cipher_sha256": "f35b8276c5edf5f436b1f479cd409fb9834aecaa2849dde12a751a841a33b80d",
-      "file": "book/v04.txt",
-      "html_sha256": "3f4f9bcc6af89fdec4fd7fd410a16e633e18dd08c318f03f5e240c050f7aa5e6",
+      "volume": 4,
       "pages": [
         97,
         98,
@@ -198,14 +178,14 @@
         127,
         128
       ],
-      "reviewed_html_sha256": "b7de95cae4d8e1dbc812bd1f3a058a8df1a1f92bca07e48c470a316931171c39",
-      "volume": 4
+      "html_sha256": "3f4f9bcc6af89fdec4fd7fd410a16e633e18dd08c318f03f5e240c050f7aa5e6",
+      "bytes": 20077777,
+      "file": "book/v04.txt",
+      "cipher_sha256": "f35b8276c5edf5f436b1f479cd409fb9834aecaa2849dde12a751a841a33b80d",
+      "reviewed_html_sha256": "b7de95cae4d8e1dbc812bd1f3a058a8df1a1f92bca07e48c470a316931171c39"
     },
     {
-      "bytes": 2061827,
-      "cipher_sha256": "d2894032577ed0a1bd123771f504ff2d9d18c9a7e31f5798b78b5c06d194f2c6",
-      "file": "book/v05.txt",
-      "html_sha256": "5a6368ff5d193795ce0fad53e7d755798daeeee86547aea1c9d27bf1229e9971",
+      "volume": 5,
       "pages": [
         129,
         130,
@@ -240,14 +220,14 @@
         159,
         160
       ],
-      "reviewed_html_sha256": "b2f2b116956ceb96ed83ee063384209085fb88beb3b49dc94f02692d1e3f67cd",
-      "volume": 5
+      "html_sha256": "5a6368ff5d193795ce0fad53e7d755798daeeee86547aea1c9d27bf1229e9971",
+      "bytes": 2061827,
+      "file": "book/v05.txt",
+      "cipher_sha256": "d2894032577ed0a1bd123771f504ff2d9d18c9a7e31f5798b78b5c06d194f2c6",
+      "reviewed_html_sha256": "b2f2b116956ceb96ed83ee063384209085fb88beb3b49dc94f02692d1e3f67cd"
     },
     {
-      "bytes": 2236691,
-      "cipher_sha256": "3c691ae3d79faba279c970504577e6a7d4760660d60198860c63397f1a81ccee",
-      "file": "book/v06.txt",
-      "html_sha256": "4d9026937bea0bd8e0cb759c219df5c44b3b20d672309adde979658b7b2d22ae",
+      "volume": 6,
       "pages": [
         161,
         162,
@@ -282,14 +262,14 @@
         191,
         192
       ],
-      "reviewed_html_sha256": "9c5a5ea87f9eb91d543aed2e2a04ab2ee3942eb92dfe8475d49013dd4379f205",
-      "volume": 6
+      "html_sha256": "54d17f911ff9de2aca4eaa757a80b51d538d3114e97fbab9d6725b750ae56c32",
+      "bytes": 2236666,
+      "file": "book/v06.txt",
+      "cipher_sha256": "a30e15710e56716b0c46b093ba4401bb3188f6d250ca0265101f1dc6aea87293",
+      "reviewed_html_sha256": "d4dfc958ed2ba0ac2273844e4bb0dd34998a113e7630f981aa87108a851a55d6"
     },
     {
-      "bytes": 1996931,
-      "cipher_sha256": "8842f386302e0786f52b2c1ccc1635a13331706794624f6f0ac0e41da2ea35c7",
-      "file": "book/v07.txt",
-      "html_sha256": "3924282404524b59df841119ff43426103fc57db5ae0b84f724a6edad309940e",
+      "volume": 7,
       "pages": [
         193,
         194,
@@ -324,14 +304,14 @@
         223,
         224
       ],
-      "reviewed_html_sha256": "212645ce19beadc3d66a29f5e3f30aac536202f7dcf059ad6f90034be62d5928",
-      "volume": 7
+      "html_sha256": "3924282404524b59df841119ff43426103fc57db5ae0b84f724a6edad309940e",
+      "bytes": 1996931,
+      "file": "book/v07.txt",
+      "cipher_sha256": "8842f386302e0786f52b2c1ccc1635a13331706794624f6f0ac0e41da2ea35c7",
+      "reviewed_html_sha256": "212645ce19beadc3d66a29f5e3f30aac536202f7dcf059ad6f90034be62d5928"
     },
     {
-      "bytes": 6326894,
-      "cipher_sha256": "b44b8f2a7a22d1b005afd5e0f9c413ab540984b80334a271e5b36cb5af096ac9",
-      "file": "book/v08.txt",
-      "html_sha256": "684a2d4776866a54823e06aea650b537debd862ffc600105b79e4d242daa7fae",
+      "volume": 8,
       "pages": [
         225,
         226,
@@ -366,14 +346,14 @@
         255,
         256
       ],
-      "reviewed_html_sha256": "4f4f5f77417c1a55e43cf88da63289f374016bd3205411b7c8219e3023f64c27",
-      "volume": 8
+      "html_sha256": "684a2d4776866a54823e06aea650b537debd862ffc600105b79e4d242daa7fae",
+      "bytes": 6326894,
+      "file": "book/v08.txt",
+      "cipher_sha256": "b44b8f2a7a22d1b005afd5e0f9c413ab540984b80334a271e5b36cb5af096ac9",
+      "reviewed_html_sha256": "4f4f5f77417c1a55e43cf88da63289f374016bd3205411b7c8219e3023f64c27"
     },
     {
-      "bytes": 2686628,
-      "cipher_sha256": "1b85c7bc4509f7f6d3b513a045acac9bf9411f0082573c476617614ceca9b1fb",
-      "file": "book/v09.txt",
-      "html_sha256": "6718d1c9b54e6ba616a3db9c39a03662a2b4afb2f2f74d8a74dba68a1e0a7b5e",
+      "volume": 9,
       "pages": [
         257,
         258,
@@ -408,14 +388,14 @@
         287,
         288
       ],
-      "reviewed_html_sha256": "f33714b763e785e501218f541f79de8027a82ac1707498da9b5499d08b54f823",
-      "volume": 9
+      "html_sha256": "6718d1c9b54e6ba616a3db9c39a03662a2b4afb2f2f74d8a74dba68a1e0a7b5e",
+      "bytes": 2686628,
+      "file": "book/v09.txt",
+      "cipher_sha256": "1b85c7bc4509f7f6d3b513a045acac9bf9411f0082573c476617614ceca9b1fb",
+      "reviewed_html_sha256": "f33714b763e785e501218f541f79de8027a82ac1707498da9b5499d08b54f823"
     },
     {
-      "bytes": 2063949,
-      "cipher_sha256": "4100baa6d8f0a33beb65dd92ec32c5ddb89dfaebec1f48768cf01ae8d7c54aee",
-      "file": "book/v10.txt",
-      "html_sha256": "f6682af7406d4623c29fb64664053a2f635b7055b1cbdff0bdb6ad3b6ef11112",
+      "volume": 10,
       "pages": [
         289,
         290,
@@ -450,14 +430,14 @@
         319,
         320
       ],
-      "reviewed_html_sha256": "385da7cc73b7b90bb51e4872b2a50c95c0f3177a4e5714c20174b0f93f5013c8",
-      "volume": 10
+      "html_sha256": "f6682af7406d4623c29fb64664053a2f635b7055b1cbdff0bdb6ad3b6ef11112",
+      "bytes": 2063949,
+      "file": "book/v10.txt",
+      "cipher_sha256": "4100baa6d8f0a33beb65dd92ec32c5ddb89dfaebec1f48768cf01ae8d7c54aee",
+      "reviewed_html_sha256": "385da7cc73b7b90bb51e4872b2a50c95c0f3177a4e5714c20174b0f93f5013c8"
     },
     {
-      "bytes": 2200779,
-      "cipher_sha256": "96bb1be01788810bfbcd5b15cfc8f002fbd59ca5f9afad992d64037ff9778334",
-      "file": "book/v11.txt",
-      "html_sha256": "288ec70e5dc84b86b81a57c29b0c779c4f39189f9d163d25710f58bc63fac695",
+      "volume": 11,
       "pages": [
         321,
         322,
@@ -492,14 +472,14 @@
         351,
         352
       ],
-      "reviewed_html_sha256": "aa17ccc9d18fea7f69c0f0b7f38cc8cc240991ac29b00ad39db2896e560a681c",
-      "volume": 11
+      "html_sha256": "288ec70e5dc84b86b81a57c29b0c779c4f39189f9d163d25710f58bc63fac695",
+      "bytes": 2200779,
+      "file": "book/v11.txt",
+      "cipher_sha256": "96bb1be01788810bfbcd5b15cfc8f002fbd59ca5f9afad992d64037ff9778334",
+      "reviewed_html_sha256": "aa17ccc9d18fea7f69c0f0b7f38cc8cc240991ac29b00ad39db2896e560a681c"
     },
     {
-      "bytes": 2336866,
-      "cipher_sha256": "7bdc0b481dbe8493e0ff39a53a1d7dc2d7381c609ad53c7df36df12c540c9b62",
-      "file": "book/v12.txt",
-      "html_sha256": "0ea605c0e0d7e33813412cfdaf93093748dec0db9b01e1d5039a1d3020178dc0",
+      "volume": 12,
       "pages": [
         353,
         354,
@@ -534,14 +514,14 @@
         383,
         384
       ],
-      "reviewed_html_sha256": "1d5cdcb5f5f45e1e2df8dbed7d645c8fbec934a146c303203c6381eae394ea97",
-      "volume": 12
+      "html_sha256": "0ea605c0e0d7e33813412cfdaf93093748dec0db9b01e1d5039a1d3020178dc0",
+      "bytes": 2336866,
+      "file": "book/v12.txt",
+      "cipher_sha256": "7bdc0b481dbe8493e0ff39a53a1d7dc2d7381c609ad53c7df36df12c540c9b62",
+      "reviewed_html_sha256": "1d5cdcb5f5f45e1e2df8dbed7d645c8fbec934a146c303203c6381eae394ea97"
     },
     {
-      "bytes": 2186754,
-      "cipher_sha256": "5ff400511b13d7afefba21afe2d450c2c350f189524b72ad1fccb2c34d6ad963",
-      "file": "book/v13.txt",
-      "html_sha256": "2ad49b83075f205f1b2e3aa15a178f48cfad1673ce0610cbf1cea18eebd64cb8",
+      "volume": 13,
       "pages": [
         385,
         386,
@@ -576,14 +556,14 @@
         415,
         416
       ],
-      "reviewed_html_sha256": "498f04d10ac240285b3d34224c8c0e5cb54752a6a68bbde796a71ff206f149cb",
-      "volume": 13
+      "html_sha256": "2ad49b83075f205f1b2e3aa15a178f48cfad1673ce0610cbf1cea18eebd64cb8",
+      "bytes": 2186754,
+      "file": "book/v13.txt",
+      "cipher_sha256": "5ff400511b13d7afefba21afe2d450c2c350f189524b72ad1fccb2c34d6ad963",
+      "reviewed_html_sha256": "498f04d10ac240285b3d34224c8c0e5cb54752a6a68bbde796a71ff206f149cb"
     },
     {
-      "bytes": 3215399,
-      "cipher_sha256": "a27a9c83194a4b1f49a1a3cd3112a87297fc88d31af971413d74f458fe76627c",
-      "file": "book/v14.txt",
-      "html_sha256": "fd86d8ca941726ac6c1a659bdb3fb88a46952cbfaccf363e0cd10222500a91fc",
+      "volume": 14,
       "pages": [
         417,
         418,
@@ -618,14 +598,14 @@
         447,
         448
       ],
-      "reviewed_html_sha256": "11cdd98bc642acd903a8adabd5237e5ff5534e1b0bd1359a63b7758153e35c07",
-      "volume": 14
+      "html_sha256": "fd86d8ca941726ac6c1a659bdb3fb88a46952cbfaccf363e0cd10222500a91fc",
+      "bytes": 3215399,
+      "file": "book/v14.txt",
+      "cipher_sha256": "a27a9c83194a4b1f49a1a3cd3112a87297fc88d31af971413d74f458fe76627c",
+      "reviewed_html_sha256": "11cdd98bc642acd903a8adabd5237e5ff5534e1b0bd1359a63b7758153e35c07"
     },
     {
-      "bytes": 5983941,
-      "cipher_sha256": "647cfb965acc3f52ba8d49cb04721a7969eaa6ea75804265a8c272bd3859611e",
-      "file": "book/v15.txt",
-      "html_sha256": "84ace2e3e0e027447fd99db36c4d74e83d648b35fed4692327ffe9cfbcb88ee5",
+      "volume": 15,
       "pages": [
         449,
         450,
@@ -660,14 +640,14 @@
         479,
         480
       ],
-      "reviewed_html_sha256": "17422c8e47b1ccff3d2a62bdee764050f87200d9fc52d76fcb92fedfa2c0cacf",
-      "volume": 15
+      "html_sha256": "84ace2e3e0e027447fd99db36c4d74e83d648b35fed4692327ffe9cfbcb88ee5",
+      "bytes": 5983941,
+      "file": "book/v15.txt",
+      "cipher_sha256": "647cfb965acc3f52ba8d49cb04721a7969eaa6ea75804265a8c272bd3859611e",
+      "reviewed_html_sha256": "17422c8e47b1ccff3d2a62bdee764050f87200d9fc52d76fcb92fedfa2c0cacf"
     },
     {
-      "bytes": 2987977,
-      "cipher_sha256": "e2b20dc0bffd96b9d93afb34f8851227df628606c672935266d087c9fea1e1c8",
-      "file": "book/v16.txt",
-      "html_sha256": "8e1d4f2cf34ca2088f9e96f151d94df0b7cf55f33556ad30560c7796901a5c4a",
+      "volume": 16,
       "pages": [
         481,
         482,
@@ -702,14 +682,14 @@
         511,
         512
       ],
-      "reviewed_html_sha256": "0d3cb03def1fcc13dae613a3711c69ec33c2d051b31609d51cd35ceb2cfceb96",
-      "volume": 16
+      "html_sha256": "4afa76c3f3bf1602678397f214cc98d1e3740b336fea7f6f42fcec01bfb8a136",
+      "bytes": 2988009,
+      "file": "book/v16.txt",
+      "cipher_sha256": "41870ef10013f2a7e8b88db89118d3a59d58e8d80cc6eca40e4c4daaa3165b93",
+      "reviewed_html_sha256": "cbef819530fbae3b4daf2d16f4c9b63b21d7acacc8dbd7563e9ea42ca2e19d13"
     },
     {
-      "bytes": 2791384,
-      "cipher_sha256": "12e722e14c58eb6d3049e7f1320baa66dc224261283ebf86eb7f9b08247d34fe",
-      "file": "book/v17.txt",
-      "html_sha256": "1dbdc464014ae8b6e5b75c6aff3350f4ef4c3212fbe177d8f75f68761a96463d",
+      "volume": 17,
       "pages": [
         513,
         514,
@@ -744,14 +724,14 @@
         543,
         544
       ],
-      "reviewed_html_sha256": "ca2e85329083027b65840deb4fb3e60f5d9d07860055f73ab04c1e22756a49ea",
-      "volume": 17
+      "html_sha256": "1dbdc464014ae8b6e5b75c6aff3350f4ef4c3212fbe177d8f75f68761a96463d",
+      "bytes": 2791384,
+      "file": "book/v17.txt",
+      "cipher_sha256": "12e722e14c58eb6d3049e7f1320baa66dc224261283ebf86eb7f9b08247d34fe",
+      "reviewed_html_sha256": "ca2e85329083027b65840deb4fb3e60f5d9d07860055f73ab04c1e22756a49ea"
     },
     {
-      "bytes": 3150482,
-      "cipher_sha256": "c547512b5418ef4cc7af5701ebcd73144d30adff892ac49dc49752a3d747719f",
-      "file": "book/v18.txt",
-      "html_sha256": "38c94b6a6e889f4ad17722f1bc4be053422d5782869140b28c2edda389f21ea1",
+      "volume": 18,
       "pages": [
         545,
         546,
@@ -786,14 +766,14 @@
         575,
         576
       ],
-      "reviewed_html_sha256": "450e717fc0b6724137b5f46c382aebba6030549fbe5bd945ac7117f260697639",
-      "volume": 18
+      "html_sha256": "38c94b6a6e889f4ad17722f1bc4be053422d5782869140b28c2edda389f21ea1",
+      "bytes": 3150482,
+      "file": "book/v18.txt",
+      "cipher_sha256": "c547512b5418ef4cc7af5701ebcd73144d30adff892ac49dc49752a3d747719f",
+      "reviewed_html_sha256": "450e717fc0b6724137b5f46c382aebba6030549fbe5bd945ac7117f260697639"
     },
     {
-      "bytes": 2582242,
-      "cipher_sha256": "064e34bb4ec3b2c0b0e7cc5658b4ebbf835513b81f42a1f4c5edd2836b2e7672",
-      "file": "book/v19.txt",
-      "html_sha256": "b014a0fab0b03ca30fc45cbd2133bd52d0305b3b96b487df0d02ce8fff196c64",
+      "volume": 19,
       "pages": [
         577,
         578,
@@ -828,14 +808,14 @@
         607,
         608
       ],
-      "reviewed_html_sha256": "6b2115143a7b68e62a297ff69c4e843e6b2e36b5dd11b603f1d769f64164c305",
-      "volume": 19
+      "html_sha256": "b014a0fab0b03ca30fc45cbd2133bd52d0305b3b96b487df0d02ce8fff196c64",
+      "bytes": 2582242,
+      "file": "book/v19.txt",
+      "cipher_sha256": "064e34bb4ec3b2c0b0e7cc5658b4ebbf835513b81f42a1f4c5edd2836b2e7672",
+      "reviewed_html_sha256": "6b2115143a7b68e62a297ff69c4e843e6b2e36b5dd11b603f1d769f64164c305"
     },
     {
-      "bytes": 2244459,
-      "cipher_sha256": "ea551c16eda83a819f38540358f2bfd94e85a7afd5e5d2ab4ecd7be8aa94a6e7",
-      "file": "book/v20.txt",
-      "html_sha256": "90b4cd71434942f88617e912b640d92a1757eb18bf0d925183a6ad04f9083acc",
+      "volume": 20,
       "pages": [
         609,
         610,
@@ -870,14 +850,14 @@
         639,
         640
       ],
-      "reviewed_html_sha256": "c92fafb8ef3ea7ecebb8d2c4cd9a4990bb53770559037fb135b04ab31f7fc7ad",
-      "volume": 20
+      "html_sha256": "90b4cd71434942f88617e912b640d92a1757eb18bf0d925183a6ad04f9083acc",
+      "bytes": 2244459,
+      "file": "book/v20.txt",
+      "cipher_sha256": "ea551c16eda83a819f38540358f2bfd94e85a7afd5e5d2ab4ecd7be8aa94a6e7",
+      "reviewed_html_sha256": "c92fafb8ef3ea7ecebb8d2c4cd9a4990bb53770559037fb135b04ab31f7fc7ad"
     },
     {
-      "bytes": 1720070,
-      "cipher_sha256": "c74dd9c89c87530784f9118029686e7c1c0e6534fa55bf5abf180b95d39141a9",
-      "file": "book/v21.txt",
-      "html_sha256": "30bef1bccf9f86a67c95f1cb79cd01e741f41003d5952a79aa5b98747ab85ff8",
+      "volume": 21,
       "pages": [
         641,
         642,
@@ -912,14 +892,14 @@
         671,
         672
       ],
-      "reviewed_html_sha256": "5b4f91a38b72b2f9306869d3231c2c9e393a14803d77facb51654466d072ee42",
-      "volume": 21
+      "html_sha256": "30bef1bccf9f86a67c95f1cb79cd01e741f41003d5952a79aa5b98747ab85ff8",
+      "bytes": 1720070,
+      "file": "book/v21.txt",
+      "cipher_sha256": "c74dd9c89c87530784f9118029686e7c1c0e6534fa55bf5abf180b95d39141a9",
+      "reviewed_html_sha256": "5b4f91a38b72b2f9306869d3231c2c9e393a14803d77facb51654466d072ee42"
     },
     {
-      "bytes": 2968829,
-      "cipher_sha256": "5066e4f4c8cd52b2c4daf19deaafcc4c06dcbe06517613e8e5bb2036ee3855eb",
-      "file": "book/v22.txt",
-      "html_sha256": "b429e52a0e79742f646e21dde8f250deb5270ab46df5a3ef8a2d0a9dc041a4f3",
+      "volume": 22,
       "pages": [
         673,
         674,
@@ -954,14 +934,14 @@
         703,
         704
       ],
-      "reviewed_html_sha256": "01669c6eb975b1c54a6e387b28003537b8b99032613a9661cd6fe8c2e4f1c35b",
-      "volume": 22
+      "html_sha256": "b429e52a0e79742f646e21dde8f250deb5270ab46df5a3ef8a2d0a9dc041a4f3",
+      "bytes": 2968829,
+      "file": "book/v22.txt",
+      "cipher_sha256": "5066e4f4c8cd52b2c4daf19deaafcc4c06dcbe06517613e8e5bb2036ee3855eb",
+      "reviewed_html_sha256": "01669c6eb975b1c54a6e387b28003537b8b99032613a9661cd6fe8c2e4f1c35b"
     },
     {
-      "bytes": 3290623,
-      "cipher_sha256": "4a64dde7da25d531a8b3d0ec368d53933f891866eda626bd12065d2fd2743ffc",
-      "file": "book/v23.txt",
-      "html_sha256": "6c5aacf341bb72c2e85c830961c9508837646843ac9b1fd677ac2c537f0b2aad",
+      "volume": 23,
       "pages": [
         705,
         706,
@@ -996,14 +976,14 @@
         735,
         736
       ],
-      "reviewed_html_sha256": "86e21766d963c6153c913a183f6c71545af577e01a2e3f0609263cd8c2acb2cb",
-      "volume": 23
+      "html_sha256": "6c5aacf341bb72c2e85c830961c9508837646843ac9b1fd677ac2c537f0b2aad",
+      "bytes": 3290623,
+      "file": "book/v23.txt",
+      "cipher_sha256": "4a64dde7da25d531a8b3d0ec368d53933f891866eda626bd12065d2fd2743ffc",
+      "reviewed_html_sha256": "86e21766d963c6153c913a183f6c71545af577e01a2e3f0609263cd8c2acb2cb"
     },
     {
-      "bytes": 3448515,
-      "cipher_sha256": "aa5c9ecc3c5f90b20f2e5a8a86682d62f8120dd3f61ca42752706d2a9e63c10a",
-      "file": "book/v24.txt",
-      "html_sha256": "3b3f2d4f66fb83faefba656ef5cc7bea97aef7bb314e304cd989bbfe24a149ab",
+      "volume": 24,
       "pages": [
         737,
         738,
@@ -1038,14 +1018,14 @@
         767,
         768
       ],
-      "reviewed_html_sha256": "32df2d52614511b4b98789716a8210da97727cfddb15e9067ab0b95d6c772590",
-      "volume": 24
+      "html_sha256": "3b3f2d4f66fb83faefba656ef5cc7bea97aef7bb314e304cd989bbfe24a149ab",
+      "bytes": 3448515,
+      "file": "book/v24.txt",
+      "cipher_sha256": "aa5c9ecc3c5f90b20f2e5a8a86682d62f8120dd3f61ca42752706d2a9e63c10a",
+      "reviewed_html_sha256": "32df2d52614511b4b98789716a8210da97727cfddb15e9067ab0b95d6c772590"
     },
     {
-      "bytes": 1493766,
-      "cipher_sha256": "c3ef4853a2bb5ebfbf082cd9971a784b8b5f9bd02de1ca20239c43e2f6817824",
-      "file": "book/v25.txt",
-      "html_sha256": "abe6800977cc8b6a24f4f744db748e34c0c31c9018c5edac3b16a6c49b9ac90e",
+      "volume": 25,
       "pages": [
         769,
         770,
@@ -1080,14 +1060,14 @@
         799,
         800
       ],
-      "reviewed_html_sha256": "49c11d7ae81860c4788cabf7580c7a0fc99794f805134aff6df44fd7da14b4b1",
-      "volume": 25
+      "html_sha256": "abe6800977cc8b6a24f4f744db748e34c0c31c9018c5edac3b16a6c49b9ac90e",
+      "bytes": 1493766,
+      "file": "book/v25.txt",
+      "cipher_sha256": "c3ef4853a2bb5ebfbf082cd9971a784b8b5f9bd02de1ca20239c43e2f6817824",
+      "reviewed_html_sha256": "49c11d7ae81860c4788cabf7580c7a0fc99794f805134aff6df44fd7da14b4b1"
     },
     {
-      "bytes": 2703338,
-      "cipher_sha256": "2f2973032c63187109d90d3a0d382b587db1268b7fc0982e55e2902705d12fdf",
-      "file": "book/v26.txt",
-      "html_sha256": "cc317a95b95c8b42c55915bdfb44067f62c76c446a7b532b9d60d7e976143482",
+      "volume": 26,
       "pages": [
         801,
         802,
@@ -1122,14 +1102,14 @@
         831,
         832
       ],
-      "reviewed_html_sha256": "c5d99f5efab6606f886bef915b5e84719cc801d13e1b7bacd3f2b24e9bbe6905",
-      "volume": 26
+      "html_sha256": "b22a453835904230448f8fbe836a6775f7dd1f80b4e8336a37a67489ab0e7281",
+      "bytes": 2703362,
+      "file": "book/v26.txt",
+      "cipher_sha256": "77249acfc9d4e8695c77d962ff20d0131f23b60a2cf4ca2d5318dfdc76dc7691",
+      "reviewed_html_sha256": "8eac8d117d91827b086e234b0c14cdf0efa18bb0cf55a1af635a806a5136d417"
     },
     {
-      "bytes": 1555653,
-      "cipher_sha256": "870046d3ac289c5018e47753961eb20adbc3cad41fa3bd4f3e0217b8260669e9",
-      "file": "book/v27.txt",
-      "html_sha256": "c95585abeeb407a02921b4317f13ff3660a065b197045540bb1aaf8496502c84",
+      "volume": 27,
       "pages": [
         833,
         834,
@@ -1164,14 +1144,14 @@
         863,
         864
       ],
-      "reviewed_html_sha256": "68e232a2e8e38b2eeab09c1baf297da8b986edc346399eb5c421e55be66959a0",
-      "volume": 27
+      "html_sha256": "c95585abeeb407a02921b4317f13ff3660a065b197045540bb1aaf8496502c84",
+      "bytes": 1555653,
+      "file": "book/v27.txt",
+      "cipher_sha256": "870046d3ac289c5018e47753961eb20adbc3cad41fa3bd4f3e0217b8260669e9",
+      "reviewed_html_sha256": "68e232a2e8e38b2eeab09c1baf297da8b986edc346399eb5c421e55be66959a0"
     },
     {
-      "bytes": 4888409,
-      "cipher_sha256": "c20021f4e591216f78c924bac60c1cc3bdfe710f2cdbdf9a9d5ba95bda9f68fd",
-      "file": "book/v28.txt",
-      "html_sha256": "df9bd4928a8bfe35dfd35aca899f919337a98be7c536746bab6f49cffe327171",
+      "volume": 28,
       "pages": [
         865,
         866,
@@ -1206,14 +1186,14 @@
         895,
         896
       ],
-      "reviewed_html_sha256": "2002fa606bf1a91828fb777ffef363261194317634cf32325b25c6047ea8fc15",
-      "volume": 28
+      "html_sha256": "df9bd4928a8bfe35dfd35aca899f919337a98be7c536746bab6f49cffe327171",
+      "bytes": 4888409,
+      "file": "book/v28.txt",
+      "cipher_sha256": "c20021f4e591216f78c924bac60c1cc3bdfe710f2cdbdf9a9d5ba95bda9f68fd",
+      "reviewed_html_sha256": "2002fa606bf1a91828fb777ffef363261194317634cf32325b25c6047ea8fc15"
     },
     {
-      "bytes": 3043183,
-      "cipher_sha256": "9d626f2a1f2b39438abd57194037c26eb25d505623857736e7d25f00e90b5e41",
-      "file": "book/v29.txt",
-      "html_sha256": "4fb855f0b5af2679191e0b98f80259f14741a5b047f6f7fd4de06aa953818cb3",
+      "volume": 29,
       "pages": [
         897,
         898,
@@ -1238,8 +1218,26 @@
         917,
         918
       ],
-      "reviewed_html_sha256": "79c14d68e1770d910f748d97007d1cd03d8b651d8144d46dade8bb2bb58a812d",
-      "volume": 29
+      "html_sha256": "cb188aa1eee947261e547c06771ef35b55a9a593d9b1e9c2f05c72933badcc48",
+      "bytes": 3043179,
+      "file": "book/v29.txt",
+      "cipher_sha256": "cfab6e5d21be211fcf8a2670c48027893aac105adc642471a888fad3be098a5a",
+      "reviewed_html_sha256": "8507fa3c381f0e83718644b2b92af74d96dbc81d36465953e92043ce2d3ba39b"
     }
-  ]
+  ],
+  "release_sha256": "78b15abb75d14d94a2ec5335a9f2c7a28a90f94453a3541d1b1245c3d785ed9a",
+  "updated_at": "2026-11-30T14:06:34+00:00",
+  "gateway": {
+    "format_version": 1,
+    "index": "gateway-a9afd2121f7ceb57c152118c6a8d722c30c6314a13b8cbf118171840d3452846.html",
+    "index_sha256": "a9afd2121f7ceb57c152118c6a8d722c30c6314a13b8cbf118171840d3452846",
+    "script": "access-c3c4cca78087adcaf8aee016497d4e4b73dedf07c3100be7d5796b0259228e24.js",
+    "script_sha256": "c3c4cca78087adcaf8aee016497d4e4b73dedf07c3100be7d5796b0259228e24"
+  },
+  "globals": {
+    "file": "book/globals.txt",
+    "cipher_sha256": "c86678314976de0c35dfb72552534f49f65f5f7b08caf9ac824b7e64aa798ce3",
+    "sha256": "d7872219875cdbc3f88a489d87e10d0bd9909fefc7b87992b5d5d2a141d7b711",
+    "bytes": 15299761
+  }
 }
