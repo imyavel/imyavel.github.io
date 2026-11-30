@@ -13,7 +13,6 @@
       "iv": "fyTcXoR2iBPuRRVp"
     }
   },
-  "batch_release": "r634b64d85ede4549b391",
   "book_id": "liellatu-pasauleziura",
   "format_version": 3,
   "gateway": {
@@ -25,13 +24,12 @@
   },
   "globals": {
     "bytes": 15299761,
-    "cipher_sha256": "43f5714e78295c3d3924e14a213e8f449b54d1c21115e125f1ec1421518cd3a7",
+    "cipher_sha256": "c86678314976de0c35dfb72552534f49f65f5f7b08caf9ac824b7e64aa798ce3",
     "file": "book/globals.txt",
-    "sha256": "c42900b5410ed99a2422b8153e2dd1820a29f08f08a3021d4b4069e53b5d4b7d"
+    "sha256": "d7872219875cdbc3f88a489d87e10d0bd9909fefc7b87992b5d5d2a141d7b711"
   },
-  "release_sha256": "6f9ba14ad243887027899fc383adfacbf7912204009051152cd6312a63dee7c4",
-  "source_commit": "6591d886005b80297fabacc705da889885e7db7a",
-  "updated_at": "2026-11-30T09:06:06.798+00:00",
+  "release_sha256": "78b15abb75d14d94a2ec5335a9f2c7a28a90f94453a3541d1b1245c3d785ed9a",
+  "updated_at": "2026-11-30T14:06:34+00:00",
   "volumes": [
     {
       "bytes": 4551067,
@@ -244,10 +242,10 @@
       "volume": 5
     },
     {
-      "bytes": 2236691,
-      "cipher_sha256": "3c691ae3d79faba279c970504577e6a7d4760660d60198860c63397f1a81ccee",
+      "bytes": 2236666,
+      "cipher_sha256": "a30e15710e56716b0c46b093ba4401bb3188f6d250ca0265101f1dc6aea87293",
       "file": "book/v06.txt",
-      "html_sha256": "4d9026937bea0bd8e0cb759c219df5c44b3b20d672309adde979658b7b2d22ae",
+      "html_sha256": "54d17f911ff9de2aca4eaa757a80b51d538d3114e97fbab9d6725b750ae56c32",
       "pages": [
         161,
         162,
@@ -282,7 +280,7 @@
         191,
         192
       ],
-      "reviewed_html_sha256": "9c5a5ea87f9eb91d543aed2e2a04ab2ee3942eb92dfe8475d49013dd4379f205",
+      "reviewed_html_sha256": "d4dfc958ed2ba0ac2273844e4bb0dd34998a113e7630f981aa87108a851a55d6",
       "volume": 6
     },
     {
@@ -664,10 +662,10 @@
       "volume": 15
     },
     {
-      "bytes": 2987977,
-      "cipher_sha256": "e2b20dc0bffd96b9d93afb34f8851227df628606c672935266d087c9fea1e1c8",
+      "bytes": 2988009,
+      "cipher_sha256": "41870ef10013f2a7e8b88db89118d3a59d58e8d80cc6eca40e4c4daaa3165b93",
       "file": "book/v16.txt",
-      "html_sha256": "8e1d4f2cf34ca2088f9e96f151d94df0b7cf55f33556ad30560c7796901a5c4a",
+      "html_sha256": "4afa76c3f3bf1602678397f214cc98d1e3740b336fea7f6f42fcec01bfb8a136",
       "pages": [
         481,
         482,
@@ -702,7 +700,7 @@
         511,
         512
       ],
-      "reviewed_html_sha256": "0d3cb03def1fcc13dae613a3711c69ec33c2d051b31609d51cd35ceb2cfceb96",
+      "reviewed_html_sha256": "cbef819530fbae3b4daf2d16f4c9b63b21d7acacc8dbd7563e9ea42ca2e19d13",
       "volume": 16
     },
     {
@@ -1084,10 +1082,10 @@
       "volume": 25
     },
     {
-      "bytes": 2703338,
-      "cipher_sha256": "2f2973032c63187109d90d3a0d382b587db1268b7fc0982e55e2902705d12fdf",
+      "bytes": 2703362,
+      "cipher_sha256": "77249acfc9d4e8695c77d962ff20d0131f23b60a2cf4ca2d5318dfdc76dc7691",
       "file": "book/v26.txt",
-      "html_sha256": "cc317a95b95c8b42c55915bdfb44067f62c76c446a7b532b9d60d7e976143482",
+      "html_sha256": "b22a453835904230448f8fbe836a6775f7dd1f80b4e8336a37a67489ab0e7281",
       "pages": [
         801,
         802,
@@ -1122,7 +1120,7 @@
         831,
         832
       ],
-      "reviewed_html_sha256": "c5d99f5efab6606f886bef915b5e84719cc801d13e1b7bacd3f2b24e9bbe6905",
+      "reviewed_html_sha256": "8eac8d117d91827b086e234b0c14cdf0efa18bb0cf55a1af635a806a5136d417",
       "volume": 26
     },
     {
@@ -1210,10 +1208,10 @@
       "volume": 28
     },
     {
-      "bytes": 3043183,
-      "cipher_sha256": "9d626f2a1f2b39438abd57194037c26eb25d505623857736e7d25f00e90b5e41",
+      "bytes": 3043179,
+      "cipher_sha256": "cfab6e5d21be211fcf8a2670c48027893aac105adc642471a888fad3be098a5a",
       "file": "book/v29.txt",
-      "html_sha256": "4fb855f0b5af2679191e0b98f80259f14741a5b047f6f7fd4de06aa953818cb3",
+      "html_sha256": "cb188aa1eee947261e547c06771ef35b55a9a593d9b1e9c2f05c72933badcc48",
       "pages": [
         897,
         898,
@@ -1238,7 +1236,7 @@
         917,
         918
       ],
-      "reviewed_html_sha256": "79c14d68e1770d910f748d97007d1cd03d8b651d8144d46dade8bb2bb58a812d",
+      "reviewed_html_sha256": "8507fa3c381f0e83718644b2b92af74d96dbc81d36465953e92043ce2d3ba39b",
       "volume": 29
     }
   ]
