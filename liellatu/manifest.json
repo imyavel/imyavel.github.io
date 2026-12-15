@@ -21,8 +21,8 @@
     "file": "book/globals.txt",
     "sha256": "5ce069dfcc9d43fe34cf4c128594f3744548e0da9450f92acf37e7041732ab19"
   },
-  "source_commit": "0abd917fe3bc67b959cd6565a6ce6fd22597b10c",
-  "updated_at": "2026-12-15T21:44:18+00:00",
+  "source_commit": "77a368db8113a1894d024481bde4bd53fca9e6d8",
+  "updated_at": "2026-12-15T22:06:48+00:00",
   "volumes": [
     {
       "bytes": 4010773,
